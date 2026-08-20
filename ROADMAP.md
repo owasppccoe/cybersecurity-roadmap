@@ -300,7 +300,6 @@ flowchart TD
 | Resource | Type | Cost |
 |---|---|---|
 | [Professor Messer's Security+ Course](https://www.professormesser.com/security-plus/sy0-701/sy0-701-training-course/) | Full video course covering core security concepts | Free (paid study notes/practice exams optional) |
-| [ISC2 Certified in Cybersecurity (CC) free course](https://www.isc2.org/certifications/cc) | Official free training + free exam voucher (limited-time offers) | Free |
 | [OWASP Top 10](https://owasp.org/www-project-top-ten/) | The single most important list of web risk categories to know | Free |
 | [NIST Glossary / Cybersecurity Framework](https://csrc.nist.gov/glossary) | Authoritative definitions for terminology | Free |
 | CompTIA Security+ official study guide | Deeper structured prep | Paid |
