@@ -93,7 +93,7 @@ This roadmap is meant to stay a **living document** — tools, platforms, and ce
 
 ## Maintained by
 
-This roadmap is maintained by the OWASP Student Chapter for the benefit of the wider beginner cybersecurity community. It draws on the collective experience of chapter members, mentors, and publicly available industry resources.
+This roadmap is maintained by the OWASP Student Chapter PCCoE for the benefit of the wider beginner cybersecurity community. It draws on the collective experience of chapter members, mentors, and publicly available industry resources.
 
 ---
 
